@@ -192,7 +192,7 @@ mysql -u root -p < database/schema.sql
 
 MIT License. See [LICENSE](./LICENSE).
 
-**Developed by [Leonardo Diaz](https://github.com/LeoDiaz-DataSc)**
+**Developed by [Diego Leobardo Diaz Hernandez](https://github.com/LeoDiaz-DataSc)**
 
 ---
 
@@ -281,4 +281,4 @@ Backend API (Front Controller PHP)
 - [ ] Documentacion OpenAPI / Swagger
 - [ ] Despliegue en la nube (Azure App Service)
 
-**Desarrollado por [Leonardo Diaz](https://github.com/LeoDiaz-DataSc)**
+**Desarrollado por [Diego Leobardo Diaz Hernandez](https://github.com/LeoDiaz-DataSc)**
