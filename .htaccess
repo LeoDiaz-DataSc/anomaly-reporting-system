@@ -1,0 +1,31 @@
+# =============================================================
+# CFE API & Web – Configuración global del servidor
+# -------------------------------------------------------------
+# • Desactiva la visualización de errores al cliente
+# • Activa el registro de errores en un archivo dedicado
+# • Impide el listado de directorios
+# =============================================================
+
+# Asegurarse de que mod_php esté disponible
+<IfModule mod_php7.c>
+    # No mostrar errores al navegador (seguridad / UX)
+    php_flag display_startup_errors Off
+    php_flag display_errors Off
+
+    # Registrar todos los errores (E_ALL)
+    php_flag log_errors On
+    php_value error_reporting 32767
+
+    # Ruta relativa al archivo de log personalizado
+    php_value error_log "log/error.log"
+</IfModule>
+
+# Desactivar listado de directorios
+Options -Indexes
+
+# Habilitar compresión (mejora de rendimiento)
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript application/json
+</IfModule>
+
+# Fin del archivo

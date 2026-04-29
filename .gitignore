@@ -1,0 +1,38 @@
+# Environment
+.env
+
+# PHP
+vendor/
+composer.lock
+composer.phar
+
+# Uploads
+cfeapirest/uploads/*
+!cfeapirest/uploads/.gitkeep
+
+# Logs
+cfeapirest/logs/*.log
+log/
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Node (for future frontend migration)
+node_modules/
+dist/
+build/
+
+# Docker
+docker-compose.override.yml
+
+# Backup
+*.bak
+*.sql.bak

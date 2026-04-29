@@ -1,0 +1,7 @@
+{
+    "name": "kotli/cfeapirest",
+    "minimum-stability": "stable",
+    "require": {
+        "phpoffice/phpspreadsheet": "^4.4"
+    }
+}
